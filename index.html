@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adarsh Vidya Mandir Inter College | Affiliated to UPMSP Prayagraj (UP Board)</title>
+
+  <!-- Google Fonts: Inter & Merriweather -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Theme: Deep Saffron, Navy Blue & White -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              700: '#1e3a8a',
+              800: '#172554',
+              900: '#0f172a',
+            },
+            saffron: {
+              50: '#fff7ed',
+              100: '#ffedd5',
+              400: '#fb923c',
+              500: '#f97316',
+              600: '#ea580c',
+              700: '#c2410c',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Merriweather', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Live Scrolling Ticker Animation */
+    @keyframes ticker {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+    .animate-ticker {
+      display: inline-block;
+      white-space: nowrap;
+      animation: ticker 30s linear infinite;
+    }
+    .animate-ticker:hover {
+      animation-play-state: paused;
+    }
+
+    /* Dignified Hero Background */
+    .hero-bg {
+      background-color: #0f172a;
+      background-image:
+        radial-gradient(rgba(249, 115, 22, 0.16) 1.5px, transparent 1.5px),
+        linear-gradient(135deg, #0f172a 0%, #172554 55%, #1e3a8a 100%);
+      background-size: 28px 28px, 100% 100%;
+    }
+  </style>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased overflow-x-hidden">
+
+  <!-- ==================== 1. TOP INFO BAR ==================== -->
+  <div class="bg-navy-900 text-slate-200 text-xs border-b border-navy-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <!-- School Codes & Contact -->
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+        <span class="font-semibold text-saffron-400">UDISE Code: <strong class="text-white">09260100101</strong></span>
+        <span class="hidden sm:inline text-slate-600">|</span>
+        <span class="font-semibold text-saffron-400">UPMSP School Code: <strong class="text-white">1042</strong></span>
+        <span class="hidden md:inline text-slate-600">|</span>
+        <a href="tel:+919415012345" class="hidden md:inline hover:text-saffron-400 transition">&#128222; +91 94150 12345</a>
+        <span class="hidden lg:inline text-slate-600">|</span>
+        <a href="mailto:avmic.upboard@gmail.com" class="hidden lg:inline hover:text-saffron-400 transition">&#9993; avmic.upboard@gmail.com</a>
+      </div>
+
+      <!-- UP Board Quick Links -->
+      <div class="flex items-center gap-2">
+        <a href="https://upmsp.edu.in" target="_blank" rel="noopener noreferrer" class="bg-saffron-600 hover:bg-saffron-500 text-white font-semibold px-2.5 py-1 rounded-md transition">
+          UPMSP Portal &#8599;
+        </a>
+        <a href="https://scholarship.up.gov.in" target="_blank" rel="noopener noreferrer" class="bg-navy-700 hover:bg-navy-800 border border-white/15 text-white font-semibold px-2.5 py-1 rounded-md transition">
+          UP Scholarship &#8599;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 2. STICKY NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand / Logo -->
+        <a href="#home" class="flex items-center gap-3 group">
+          <div class="w-12 h-12 rounded-xl bg-navy-800 flex items-center justify-center shadow-md border-2 border-saffron-500">
+            <svg class="w-8 h-8" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M32 6L54 14V31C54 45 44.5 55.5 32 60C19.5 55.5 10 45 10 31V14L32 6Z" fill="#172554" stroke="#f97316" stroke-width="3"/>
+              <!-- Diya / Lamp of Knowledge -->
+              <path d="M32 16C35 21 37 24 32 29C27 24 29 21 32 16Z" fill="#fb923c"/>
+              <path d="M22 31H42C40 36 36 38 32 38C28 38 24 36 22 31Z" fill="#f97316"/>
+              <!-- Open Book -->
+              <path d="M18 41C22 39 28 39 32 42C36 39 42 39 46 41V49C42 47 36 47 32 50C28 47 22 47 18 49V41Z" fill="#ffffff"/>
+              <path d="M32 42V50" stroke="#172554" stroke-width="2"/>
+            </svg>
+          </div>
+          <div>
+            <span class="block font-serif font-bold text-base sm:text-lg text-navy-800 leading-tight">Adarsh Vidya Mandir Inter College</span>
+            <span class="block text-[11px] sm:text-xs font-medium text-saffron-600">Affiliated to UPMSP Prayagraj &bull; Hindi &amp; English Medium</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden xl:flex items-center gap-5 text-sm font-semibold text-slate-700">
+          <a href="#home" class="hover:text-saffron-600 transition">Home</a>
+          <a href="#about" class="hover:text-saffron-600 transition">About Us</a>
+          <a href="#academics" class="hover:text-saffron-600 transition">Academics</a>
+          <a href="#notices" class="hover:text-saffron-600 transition">Notice Board</a>
+          <a href="#teachers" class="hover:text-saffron-600 transition">Teachers</a>
+          <a href="#gallery" class="hover:text-saffron-600 transition">Gallery</a>
+          <a href="#admissions" class="hover:text-saffron-600 transition">Admissions</a>
+          <a href="#contact" class="hover:text-saffron-600 transition">Contact</a>
+        </nav>
+
+        <!-- Action CTA + Mobile Menu Button -->
+        <div class="flex items-center gap-3">
+          <a href="#admissions" class="hidden sm:inline-flex items-center gap-1.5 bg-saffron-600 hover:bg-saffron-700 text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-sm transition">
+            Apply Now
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+          </a>
+          <button id="mobileMenuBtn" aria-label="Toggle Navigation" class="xl:hidden p-2.5 rounded-xl border border-slate-200 text-navy-800 hover:bg-slate-100 transition">
+            <svg id="iconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <svg id="iconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden xl:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-1.5 shadow-lg">
+      <a href="#home" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-saffron-50 hover:text-saffron-700">Home</a>
+      <a href="#about" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-saffron-50 hover:text-saffron-700">About Us</a>
+      <a href="#academics" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-saffron-50 hover:text-saffron-700">Academics</a>
+      <a href="#notices" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-saffron-50 hover:text-saffron-700">Notice Board</a>
+      <a href="#teachers" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-saffron-50 hover:text-saffron-700">Teachers</a>
+      <a href="#gallery" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-saffron-50 hover:text-saffron-700">Gallery</a>
+      <a href="#admissions" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-saffron-50 hover:text-saffron-700">Admissions</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-saffron-50 hover:text-saffron-700">Contact Us</a>
+    </div>
+  </header>
+
+  <!-- ==================== 3. HERO SECTION ==================== -->
+  <section id="home" class="hero-bg text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Hero Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex flex-wrap items-center gap-2 bg-saffron-600/20 border border-saffron-400/40 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold text-saffron-300">
+            <span class="w-2 h-2 rounded-full bg-saffron-400"></span>
+            Recognized &amp; Affiliated to UPMSP, Prayagraj (UP Board) &bull; School Code: 1042
+          </div>
+
+          <h1 class="font-serif text-3xl sm:text-5xl font-black leading-tight">
+            Adarsh Vidya Mandir <span class="text-saffron-400">Inter College</span>
+          </h1>
+
+          <p class="text-slate-200 text-base sm:text-lg max-w-2xl leading-relaxed">
+            <em>"विद्या ददाति विनयम्"</em> — Building strong foundations in Science, Arts, and Commerce with disciplined values, Hindi &amp; English medium instruction, and modern smart classrooms from Nursery to Class XII.
+          </p>
+
+          <div class="flex flex-wrap gap-4 pt-2">
+            <a href="#admissions" class="inline-flex items-center gap-2 bg-saffron-600 hover:bg-saffron-500 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg transition">
+              Apply for Admission
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+            </a>
+            <a href="#notices" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold px-6 py-3.5 rounded-xl backdrop-blur-sm transition">
+              View Notices
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Hero Campus Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-4 shadow-2xl">
+            <svg viewBox="0 0 500 320" class="w-full h-auto rounded-2xl bg-gradient-to-b from-orange-100 via-amber-50 to-emerald-100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Adarsh Vidya Mandir Inter College Campus">
+              <!-- Rising Sun -->
+              <circle cx="415" cy="60" r="32" fill="#f97316" opacity="0.9"/>
+              <circle cx="415" cy="60" r="45" fill="#fb923c" opacity="0.25"/>
+              <!-- Ground -->
+              <rect x="0" y="245" width="500" height="75" fill="#15803d"/>
+              <path d="M190 320 L230 245 L270 245 L310 320 Z" fill="#e2e8f0"/>
+              <!-- Main Inter College Building -->
+              <rect x="80" y="125" width="340" height="125" rx="6" fill="#ffffff" stroke="#172554" stroke-width="3"/>
+              <rect x="80" y="125" width="95" height="125" fill="#f8fafc"/>
+              <rect x="325" y="125" width="95" height="125" fill="#f8fafc"/>
+              <!-- Roof Pediment -->
+              <polygon points="175,125 250,72 325,125" fill="#172554"/>
+              <circle cx="250" cy="104" r="10" fill="#f97316"/>
+              <!-- Nameplate -->
+              <rect x="180" y="136" width="140" height="22" rx="4" fill="#ea580c"/>
+              <text x="250" y="151" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="bold" font-family="Inter, sans-serif">ADARSH VIDYA MANDIR</text>
+              <!-- Entrance Gate -->
+              <path d="M225 250 V200 C225 186 275 186 275 200 V250 Z" fill="#172554"/>
+              <rect x="249" y="195" width="2" height="55" fill="#f97316"/>
+              <!-- Windows -->
+              <g fill="#60a5fa" stroke="#172554" stroke-width="2">
+                <rect x="102" y="148" width="24" height="28" rx="3"/>
+                <rect x="138" y="148" width="24" height="28" rx="3"/>
+                <rect x="102" y="192" width="24" height="28" rx="3"/>
+                <rect x="138" y="192" width="24" height="28" rx="3"/>
+                <rect x="338" y="148" width="24" height="28" rx="3"/>
+                <rect x="374" y="148" width="24" height="28" rx="3"/>
+                <rect x="338" y="192" width="24" height="28" rx="3"/>
+                <rect x="374" y="192" width="24" height="28" rx="3"/>
+              </g>
+              <!-- National Flag -->
+              <line x1="52" y1="250" x2="52" y2="145" stroke="#334155" stroke-width="3"/>
+              <rect x="52" y="148" width="32" height="7" fill="#ff9933"/>
+              <rect x="52" y="155" width="32" height="7" fill="#ffffff"/>
+              <rect x="52" y="162" width="32" height="7" fill="#138808"/>
+              <circle cx="68" cy="158.5" r="2.2" fill="#1e3a8a"/>
+            </svg>
+            <div class="mt-3 px-2 flex items-center justify-between text-xs text-slate-200">
+              <span>UDISE: 09260100101</span>
+              <span class="text-saffron-400 font-semibold">Hindi &amp; English Medium</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Highlights -->
+      <div class="mt-14 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        <div class="bg-white/10 border border-white/15 rounded-2xl p-5 text-center">
+          <p class="text-3xl font-extrabold text-saffron-400">1500+</p>
+          <p class="text-xs sm:text-sm text-slate-200 mt-1">Enrolled Students</p>
+        </div>
+        <div class="bg-white/10 border border-white/15 rounded-2xl p-5 text-center">
+          <p class="text-3xl font-extrabold text-saffron-400">98.6%</p>
+          <p class="text-xs sm:text-sm text-slate-200 mt-1">UP Board Result</p>
+        </div>
+        <div class="bg-white/10 border border-white/15 rounded-2xl p-5 text-center">
+          <p class="text-3xl font-extrabold text-saffron-400">40+</p>
+          <p class="text-xs sm:text-sm text-slate-200 mt-1">Qualified Faculty</p>
+        </div>
+        <div class="bg-white/10 border border-white/15 rounded-2xl p-5 text-center">
+          <p class="text-3xl font-extrabold text-saffron-400">Smart</p>
+          <p class="text-xs sm:text-sm text-slate-200 mt-1">Digital Classrooms</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. LIVE TICKER & NOTICE BOARD ==================== -->
+  <!-- Live Scrolling Ticker -->
+  <div class="bg-saffron-600 text-white text-xs sm:text-sm py-2.5 overflow-hidden shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 flex items-center gap-3">
+      <span class="shrink-0 bg-navy-900 text-saffron-400 font-bold px-3 py-0.5 rounded-full text-xs uppercase tracking-wider">
+        UP Board Live
+      </span>
+      <div class="overflow-hidden flex-1">
+        <div class="animate-ticker font-medium">
+          UP Board Class 10 &amp; 12 Exam Timetable 2026-27 Released &nbsp;&bull;&nbsp;
+          UP Scholarship Pre-Matric &amp; Post-Matric School Verification Open &nbsp;&bull;&nbsp;
+          Half Yearly Examination Schedule Published &nbsp;&bull;&nbsp;
+          Class 9 &amp; 11 UPMSP Registration Checklist Verification Mandatory Before Deadline!
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notice Board Section -->
+  <section id="notices" class="py-16 lg:py-24 bg-slate-50 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-saffron-600 font-bold text-xs uppercase tracking-widest">Official Circulars</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-800 mt-2">Notice Board</h2>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="flex flex-wrap gap-2" id="noticeFilters">
+          <button data-filter="All" class="notice-btn px-4 py-2 rounded-xl text-sm font-semibold bg-navy-800 text-white transition">All</button>
+          <button data-filter="Exam" class="notice-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-saffron-50 transition">Exam</button>
+          <button data-filter="Scholarship" class="notice-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-saffron-50 transition">Scholarship</button>
+          <button data-filter="General" class="notice-btn px-4 py-2 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-saffron-50 transition">General</button>
+        </div>
+      </div>
+
+      <div id="noticesGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. ABOUT US & PRINCIPAL'S MESSAGE ==================== -->
+  <section id="about" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-saffron-600 font-bold text-xs uppercase tracking-widest">About Our College</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-800 mt-2">Excellence in UP Board Education</h2>
+        <p class="text-slate-600 mt-3 text-base">Dedicated to academic rigor, cultural values, and holistic student growth under the Uttar Pradesh Madhyamik Shiksha Parishad (UPMSP).</p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Left: Highlights -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6">
+              <div class="w-11 h-11 rounded-xl bg-saffron-600 text-white flex items-center justify-center mb-4 font-bold text-lg">01</div>
+              <h3 class="font-bold text-lg text-navy-800 mb-2">NCERT &amp; UPMSP Curriculum</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Complete alignment with UP Board NCERT syllabus in both Hindi and English mediums with regular weekly tests and board exam practice.</p>
+            </div>
+
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6">
+              <div class="w-11 h-11 rounded-xl bg-navy-800 text-saffron-400 flex items-center justify-center mb-4 font-bold text-lg">02</div>
+              <h3 class="font-bold text-lg text-navy-800 mb-2">Smart Classrooms &amp; Labs</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Interactive digital boards, well-equipped Physics, Chemistry, Biology, and Computer labs for practical conceptual clarity.</p>
+            </div>
+          </div>
+
+          <div class="bg-navy-50 border border-navy-100 rounded-2xl p-6">
+            <h3 class="font-bold text-lg text-navy-800 mb-4">Institutional Profile</h3>
+            <div class="grid sm:grid-cols-2 gap-4 text-sm">
+              <div class="bg-white p-3.5 rounded-xl border border-navy-100">
+                <span class="block text-xs text-slate-500">Affiliated Board</span>
+                <span class="font-bold text-navy-800">UPMSP, Prayagraj (UP Board)</span>
+              </div>
+              <div class="bg-white p-3.5 rounded-xl border border-navy-100">
+                <span class="block text-xs text-slate-500">UPMSP School Code</span>
+                <span class="font-bold text-navy-800">1042</span>
+              </div>
+              <div class="bg-white p-3.5 rounded-xl border border-navy-100">
+                <span class="block text-xs text-slate-500">UDISE+ Code</span>
+                <span class="font-bold text-navy-800">09260100101</span>
+              </div>
+              <div class="bg-white p-3.5 rounded-xl border border-navy-100">
+                <span class="block text-xs text-slate-500">Medium of Instruction</span>
+                <span class="font-bold text-navy-800">Hindi &amp; English Medium</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Principal's Message -->
+        <div class="lg:col-span-5 bg-navy-900 text-white rounded-3xl p-7 shadow-xl border-t-4 border-saffron-500">
+          <div class="flex items-center gap-4 mb-5">
+            <div class="w-20 h-20 rounded-full border-4 border-saffron-500 bg-saffron-50 overflow-hidden shrink-0">
+              <svg viewBox="0 0 100 100" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="Principal Avatar">
+                <rect width="100" height="100" fill="#ffedd5"/>
+                <circle cx="50" cy="38" r="18" fill="#d99b66"/>
+                <path d="M32 35 C32 18 68 18 68 35 C64 27 36 27 32 35 Z" fill="#1e293b"/>
+                <rect x="38" y="34" width="10" height="6" rx="2" fill="none" stroke="#1e293b" stroke-width="2"/>
+                <rect x="52" y="34" width="10" height="6" rx="2" fill="none" stroke="#1e293b" stroke-width="2"/>
+                <line x1="48" y1="37" x2="52" y2="37" stroke="#1e293b" stroke-width="2"/>
+                <path d="M44 47 Q50 51 56 47" stroke="#7c2d12" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <path d="M20 96 C22 68 78 68 80 96 Z" fill="#172554"/>
+                <polygon points="50,68 45,86 50,92 55,86" fill="#f97316"/>
+              </svg>
+            </div>
+            <div>
+              <span class="text-xs uppercase tracking-wider text-saffron-400 font-bold">Principal's Message</span>
+              <h3 class="font-serif text-xl font-bold mt-0.5">Dr. Devendra Pratap Singh</h3>
+              <p class="text-xs text-slate-300">M.Sc., B.Ed., Ph.D. &bull; 24 Years Experience</p>
+            </div>
+          </div>
+
+          <blockquote class="text-sm text-slate-200 leading-relaxed space-y-3 italic">
+            <p>"At Adarsh Vidya Mandir Inter College, we believe true education unites discipline, character, and modern scientific thinking. Our mission is to guide every student toward UP Board merit and lifelong success."</p>
+            <p>"With smart classrooms, dedicated teachers, and transparent parent communication, we ensure a safe and inspiring academic atmosphere."</p>
+          </blockquote>
+
+          <div class="mt-6 pt-4 border-t border-white/15 flex items-center justify-between text-xs text-saffron-400 font-semibold">
+            <span>Principal</span>
+            <span>Adarsh Vidya Mandir Inter College</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. ACADEMICS SECTION ==================== -->
+  <section id="academics" class="py-16 lg:py-24 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span class="text-saffron-600 font-bold text-xs uppercase tracking-widest">Academic Structure</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-800 mt-2">Classes &amp; Streams Offered</h2>
+        <p class="text-slate-600 mt-3 text-base">Comprehensive UP Board curriculum from foundational Primary classes to specialized Intermediate streams.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Primary -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+          <span class="inline-block px-3 py-1 rounded-full bg-saffron-100 text-saffron-700 text-xs font-bold mb-3">Classes 1 – 5</span>
+          <h3 class="font-bold text-lg text-navy-800 mb-2">Primary Section</h3>
+          <p class="text-xs text-slate-500 mb-3">Strong foundational literacy, numeracy, and moral values.</p>
+          <ul class="text-xs text-slate-700 space-y-1.5">
+            <li>&#8226; Hindi &amp; English</li>
+            <li>&#8226; Mathematics &amp; EVS</li>
+            <li>&#8226; General Knowledge &amp; Art</li>
+            <li>&#8226; Computer Basics</li>
+          </ul>
+        </div>
+
+        <!-- Junior High School -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+          <span class="inline-block px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold mb-3">Classes 6 – 8</span>
+          <h3 class="font-bold text-lg text-navy-800 mb-2">Junior High School</h3>
+          <p class="text-xs text-slate-500 mb-3">Conceptual depth and analytical skill development.</p>
+          <ul class="text-xs text-slate-700 space-y-1.5">
+            <li>&#8226; Hindi, English &amp; Sanskrit</li>
+            <li>&#8226; Science &amp; Mathematics</li>
+            <li>&#8226; Social Science (History/Geo)</li>
+            <li>&#8226; Computer &amp; Physical Ed.</li>
+          </ul>
+        </div>
+
+        <!-- High School -->
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+          <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold mb-3">Classes 9 – 10</span>
+          <h3 class="font-bold text-lg text-navy-800 mb-2">High School (UP Board)</h3>
+          <p class="text-xs text-slate-500 mb-3">Focused UPMSP Board Exam preparation &amp; OMR practice.</p>
+          <ul class="text-xs text-slate-700 space-y-1.5">
+            <li>&#8226; Hindi &amp; English</li>
+            <li>&#8226; Mathematics / Home Science</li>
+            <li>&#8226; Science (Physics, Chem, Bio)</li>
+            <li>&#8226; Social Science &amp; Drawing/Computer</li>
+          </ul>
+        </div>
+
+        <!-- Intermediate -->
+        <div class="bg-navy-800 text-white border border-navy-700 rounded-2xl p-6 shadow-md">
+          <span class="inline-block px-3 py-1 rounded-full bg-saffron-600 text-white text-xs font-bold mb-3">Classes 11 – 12</span>
+          <h3 class="font-bold text-lg text-white mb-2">Intermediate (UPMSP)</h3>
+          <p class="text-xs text-slate-300 mb-3">Specialized streams with lab practicals &amp; career guidance.</p>
+          <ul class="text-xs text-slate-200 space-y-1.5">
+            <li><strong class="text-saffron-400">Science:</strong> PCM / PCB, Hindi, Eng</li>
+            <li><strong class="text-saffron-400">Arts:</strong> History, Civics, Geo, Eco, Sociology</li>
+            <li><strong class="text-saffron-400">Commerce:</strong> Accountancy, Business Studies, Eco</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. TEACHING STAFF DIRECTORY ==================== -->
+  <section id="teachers" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+        <div>
+          <span class="text-saffron-600 font-bold text-xs uppercase tracking-widest">Dedicated Faculty</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-800 mt-2">Teaching Staff Directory</h2>
+        </div>
+
+        <!-- Search Box + Card/Table Toggle -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+          <input id="teacherSearch" type="text" placeholder="Search by name, subject, or role..." class="px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-saffron-500 sm:w-64" />
+          <div class="inline-flex bg-slate-100 p-1 rounded-xl border border-slate-200 self-start">
+            <button id="btnCardView" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-navy-800 text-white transition">Card View</button>
+            <button id="btnTableView" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-navy-800 transition">Table View</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card View -->
+      <div id="teachersCardView" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+
+      <!-- Table View -->
+      <div id="teachersTableView" class="hidden bg-white rounded-2xl border border-slate-200 shadow-sm overflow-x-auto">
+        <table class="w-full text-left border-collapse min-w-[680px]">
+          <thead>
+            <tr class="bg-navy-800 text-white text-xs uppercase tracking-wider">
+              <th class="py-3.5 px-4">Sr. No.</th>
+              <th class="py-3.5 px-4">Name</th>
+              <th class="py-3.5 px-4">Designation</th>
+              <th class="py-3.5 px-4">Qualification</th>
+              <th class="py-3.5 px-4">Subject</th>
+              <th class="py-3.5 px-4">Experience</th>
+            </tr>
+          </thead>
+          <tbody id="teachersTableBody" class="divide-y divide-slate-200 text-sm text-slate-700"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. PHOTO GALLERY + LIGHTBOX ==================== -->
+  <section id="gallery" class="py-16 lg:py-24 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-saffron-600 font-bold text-xs uppercase tracking-widest">Campus Glimpses</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-800 mt-2">Photo Gallery</h2>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="flex flex-wrap gap-2" id="galleryTabs">
+          <button data-cat="All" class="gallery-tab px-4 py-2 rounded-xl text-sm font-semibold bg-navy-800 text-white transition">All</button>
+          <button data-cat="Campus" class="gallery-tab px-4 py-2 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-saffron-50 transition">Campus</button>
+          <button data-cat="Events" class="gallery-tab px-4 py-2 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-saffron-50 transition">Events</button>
+          <button data-cat="Science Lab" class="gallery-tab px-4 py-2 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-saffron-50 transition">Science Lab</button>
+          <button data-cat="Sports" class="gallery-tab px-4 py-2 rounded-xl text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-saffron-50 transition">Sports</button>
+        </div>
+      </div>
+
+      <div id="galleryGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div id="lightboxModal" class="hidden fixed inset-0 z-50 bg-navy-900/85 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200">
+        <div>
+          <span id="lbCat" class="text-xs font-bold uppercase tracking-wider text-saffron-600"></span>
+          <h3 id="lbTitle" class="font-bold text-lg text-navy-800"></h3>
+        </div>
+        <button id="closeLightbox" aria-label="Close Preview" class="p-2 rounded-xl text-slate-500 hover:bg-slate-100 hover:text-navy-800 transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="lbImage" class="p-6 bg-slate-50"></div>
+      <p id="lbDesc" class="px-6 pb-6 pt-2 text-sm text-slate-600"></p>
+    </div>
+  </div>
+
+  <!-- ==================== 9. ONLINE ADMISSION INQUIRY FORM ==================== -->
+  <section id="admissions" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="text-saffron-600 font-bold text-xs uppercase tracking-widest">Session 2026–27</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-800 mt-2">Online Admission Inquiry</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base">Submit student details below for Nursery to Class 12th admissions. Our office will contact you shortly.</p>
+      </div>
+
+      <div class="bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm">
+        <form id="admissionForm" class="space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="stuName" class="block text-xs font-semibold text-slate-700 mb-1.5">Student Name *</label>
+              <input id="stuName" type="text" required placeholder="e.g. Aditya Kumar" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-saffron-500" />
+            </div>
+            <div>
+              <label for="fatherName" class="block text-xs font-semibold text-slate-700 mb-1.5">Father's Name *</label>
+              <input id="fatherName" type="text" required placeholder="e.g. Shri Ramesh Kumar" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-saffron-500" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="classApply" class="block text-xs font-semibold text-slate-700 mb-1.5">Class Applying For *</label>
+              <select id="classApply" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-saffron-500">
+                <option value="">-- Select Class --</option>
+                <option value="Nursery / KG">Nursery / KG</option>
+                <option value="Class 1 to 5">Class 1 to 5 (Primary)</option>
+                <option value="Class 6 to 8">Class 6 to 8 (Junior High School)</option>
+                <option value="Class 9">Class 9 (High School)</option>
+                <option value="Class 10">Class 10 (High School)</option>
+                <option value="Class 11">Class 11 (Intermediate)</option>
+                <option value="Class 12">Class 12 (Intermediate)</option>
+              </select>
+            </div>
+            <div id="streamWrapper" class="hidden">
+              <label for="streamSelect" class="block text-xs font-semibold text-slate-700 mb-1.5">Stream (For Class 11–12) *</label>
+              <select id="streamSelect" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-saffron-500">
+                <option value="">-- Select Stream --</option>
+                <option value="Science (PCM)">Science (PCM)</option>
+                <option value="Science (PCB)">Science (PCB)</option>
+                <option value="Arts">Arts / Humanities</option>
+                <option value="Commerce">Commerce</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="mobileNo" class="block text-xs font-semibold text-slate-700 mb-1.5">Mobile Number *</label>
+              <input id="mobileNo" type="tel" required pattern="[0-9+\-\s]{10,15}" placeholder="+91 98765 43210" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-saffron-500" />
+            </div>
+            <div>
+              <label for="prevSchool" class="block text-xs font-semibold text-slate-700 mb-1.5">Previous School Name</label>
+              <input id="prevSchool" type="text" placeholder="e.g. Saraswati Vidya Mandir" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-saffron-500" />
+            </div>
+          </div>
+
+          <button type="submit" class="w-full bg-saffron-600 hover:bg-saffron-700 text-white font-bold py-3.5 rounded-xl shadow-md transition">
+            Submit Admission Inquiry
+          </button>
+        </form>
+
+        <!-- Instant Confirmation Banner -->
+        <div id="admissionConfirmation" class="hidden mt-5 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm">
+          <strong class="block font-bold mb-1">&#10003; Admission Inquiry Received!</strong>
+          <span id="admissionConfirmMsg"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 10. CONTACT US & FOOTER ==================== -->
+  <section id="contact" class="py-16 lg:py-24 bg-slate-50 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="text-saffron-600 font-bold text-xs uppercase tracking-widest">Reach Out</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-800 mt-2">Contact Us</h2>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Address & Timings -->
+        <div class="lg:col-span-5 bg-white border border-slate-200 rounded-3xl p-7 shadow-sm space-y-5">
+          <div>
+            <h3 class="font-bold text-navy-800 text-sm uppercase tracking-wider">Campus Address</h3>
+            <p class="text-sm text-slate-600 mt-1">Adarsh Vidya Mandir Inter College,<br/>Station Road, Civil Lines, Unnao,<br/>Uttar Pradesh – 209801</p>
+          </div>
+          <div>
+            <h3 class="font-bold text-navy-800 text-sm uppercase tracking-wider">Office Hours</h3>
+            <p class="text-sm text-slate-600 mt-1">Monday – Saturday: 8:00 AM to 2:30 PM<br/>(Closed on Sunday &amp; Gazetted Holidays)</p>
+          </div>
+          <div>
+            <h3 class="font-bold text-navy-800 text-sm uppercase tracking-wider">Phone &amp; Email</h3>
+            <p class="text-sm text-slate-600 mt-1">Phone: +91 94150 12345 / 0515-2820101<br/>Email: avmic.upboard@gmail.com</p>
+          </div>
+        </div>
+
+        <!-- Google Maps Placeholder Card -->
+        <div class="lg:col-span-7 bg-navy-800 rounded-3xl p-5 text-white shadow-md flex flex-col justify-between">
+          <svg viewBox="0 0 540 230" class="w-full h-56 rounded-2xl bg-slate-100" xmlns="http://www.w3.org/2000/svg" aria-label="College Location Map">
+            <rect width="540" height="230" fill="#e2e8f0"/>
+            <path d="M0 70 H540 M0 165 H540 M150 0 V230 M370 0 V230" stroke="#ffffff" stroke-width="12"/>
+            <path d="M0 70 H540 M370 0 V230" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 4"/>
+            <rect x="175" y="92" width="170" height="50" rx="8" fill="#dcfce7"/>
+            <text x="260" y="121" text-anchor="middle" fill="#166534" font-size="12" font-weight="bold">Civil Lines, Uttar Pradesh</text>
+            <!-- Map Pin -->
+            <circle cx="370" cy="70" r="16" fill="#f97316" opacity="0.35"/>
+            <path d="M370 38 C360 38 353 45 353 54 C353 66 370 82 370 82 C370 82 387 66 387 54 C387 45 380 38 370 38 Z" fill="#172554"/>
+            <circle cx="370" cy="54" r="5.5" fill="#f97316"/>
+          </svg>
+          <div class="mt-4 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+            <span class="text-slate-200">Station Road, Civil Lines, Unnao (U.P.)</span>
+            <a href="https://maps.google.com/?q=Unnao,Uttar+Pradesh" target="_blank" rel="noopener noreferrer" class="text-saffron-400 hover:underline font-semibold">
+              Open in Google Maps &#8599;
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy-900 text-slate-300 pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-8 pb-10 border-b border-white/10">
+        <div class="md:col-span-2">
+          <h3 class="font-serif text-xl font-bold text-white">Adarsh Vidya Mandir Inter College</h3>
+          <p class="text-sm text-slate-400 mt-2 max-w-md leading-relaxed">
+            Affiliated to UPMSP, Prayagraj (School Code: 1042 | UDISE Code: 09260100101). Providing quality Hindi &amp; English medium education in Uttar Pradesh.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-white text-sm uppercase tracking-wider mb-3">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#about" class="hover:text-saffron-400 transition">About Us</a></li>
+            <li><a href="#academics" class="hover:text-saffron-400 transition">Academics</a></li>
+            <li><a href="#notices" class="hover:text-saffron-400 transition">Notice Board</a></li>
+            <li><a href="#admissions" class="hover:text-saffron-400 transition">Admissions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-white text-sm uppercase tracking-wider mb-3">UP Board Useful Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="https://upmsp.edu.in" target="_blank" rel="noopener noreferrer" class="hover:text-saffron-400 transition">UPMSP Official Portal (upmsp.edu.in)</a></li>
+            <li><a href="https://scholarship.up.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-saffron-400 transition">UP Scholarship (scholarship.up.gov.in)</a></li>
+            <li><a href="https://udiseplus.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-saffron-400 transition">UDISE+ Portal</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-2">
+        <p>&copy; 2026 Adarsh Vidya Mandir Inter College. All Rights Reserved.</p>
+        <p>Affiliated to UPMSP, Prayagraj (Uttar Pradesh)</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    // 1. Mobile Navigation Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const iconOpen = document.getElementById('iconOpen');
+    const iconClose = document.getElementById('iconClose');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden');
+      iconClose.classList.toggle('hidden');
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      });
+    });
+
+    // 2. Notice Board Data & Filter
+    const notices = [
+      {
+        title: "UP Board Class 10 & 12 Exam Timetable 2026–27",
+        category: "Exam",
+        date: "02 Dec 2026",
+        desc: "UPMSP High School & Intermediate Board Examination schedule has been released. Students can collect printed copies from the office."
+      },
+      {
+        title: "UP Scholarship Pre-Matric & Post-Matric Verification",
+        category: "Scholarship",
+        date: "29 Nov 2026",
+        desc: "Submit hard copies of online scholarship forms with income, caste, domicile, and Aadhaar-seeded bank passbook for school forwarding."
+      },
+      {
+        title: "Half Yearly Examination Schedule (Classes 1–12)",
+        category: "Exam",
+        date: "26 Nov 2026",
+        desc: "Half Yearly exams begin from 14th December 2026 in two shifts (8:30 AM & 11:30 AM). 75% attendance is mandatory."
+      },
+      {
+        title: "Class 9 & 11 UPMSP Registration Checklist Verification",
+        category: "General",
+        date: "22 Nov 2026",
+        desc: "All Class 9 & 11 students must verify their Name, Father's Name, DOB, and Subject codes on the UPMSP checklist before final lock."
+      },
+      {
+        title: "UP Board Practical Exam Guidelines (Class 12)",
+        category: "Exam",
+        date: "19 Nov 2026",
+        desc: "Physics, Chemistry, Biology, and Geography practical files must be signed by subject teachers by 10th January 2027."
+      },
+      {
+        title: "Parent-Teacher Meeting & Winter Uniform Notice",
+        category: "General",
+        date: "15 Nov 2026",
+        desc: "Winter uniform (Navy blazer/sweater) is compulsory from 1st December. PTM will be held on Saturday, 12th December 2026."
+      }
+    ];
+
+    const noticeColors = {
+      Exam: "bg-rose-100 text-rose-700",
+      Scholarship: "bg-emerald-100 text-emerald-800",
+      General: "bg-saffron-100 text-saffron-800"
+    };
+
+    function renderNotices(filter = "All") {
+      const grid = document.getElementById('noticesGrid');
+      const list = filter === "All" ? notices : notices.filter(n => n.category === filter);
+      grid.innerHTML = list.map(n => `
+        <article class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold ${noticeColors[n.category]}">${n.category}</span>
+              <span class="text-xs font-medium text-slate-400">${n.date}</span>
+            </div>
+            <h3 class="font-bold text-navy-800 text-base leading-snug mb-2">${n.title}</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">${n.desc}</p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-saffron-600">
+            By Order – Principal
+          </div>
+        </article>
+      `).join('');
+    }
+
+    document.querySelectorAll('.notice-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.notice-btn').forEach(b => {
+          b.classList.remove('bg-navy-800', 'text-white');
+          b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        });
+        btn.classList.add('bg-navy-800', 'text-white');
+        btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        renderNotices(btn.dataset.filter);
+      });
+    });
+
+    // 3. Teaching Staff Directory (Card/Table + Search)
+    const teachers = [
+      { name: "Dr. Devendra Pratap Singh", role: "Principal", qual: "M.Sc., B.Ed., Ph.D.", subject: "Physics & Administration", exp: "24 Years", bg: "#ffedd5", shirt: "#172554" },
+      { name: "Shri Mahendra Kumar Tiwari", role: "Lecturer (PGT)", qual: "M.Sc. (Maths), B.Ed.", subject: "Mathematics", exp: "16 Years", bg: "#dbeafe", shirt: "#1e3a8a" },
+      { name: "Smt. Rekha Srivastava", role: "Lecturer (PGT)", qual: "M.Sc. (Chem), B.Ed.", subject: "Chemistry", exp: "13 Years", bg: "#dcfce7", shirt: "#9d174d" },
+      { name: "Shri Sanjay Kumar Verma", role: "Lecturer (PGT)", qual: "M.A. (English), B.Ed.", subject: "English", exp: "11 Years", bg: "#f3e8ff", shirt: "#0f766e" },
+      { name: "Smt. Archana Mishra", role: "Lecturer (PGT)", qual: "M.A. (Hindi), B.Ed.", subject: "Hindi & Sanskrit", exp: "14 Years", bg: "#fef3c7", shirt: "#c2410c" },
+      { name: "Shri Vivek Shukla", role: "Lecturer (PGT)", qual: "M.Com., B.Ed.", subject: "Accountancy & Commerce", exp: "10 Years", bg: "#e0f2fe", shirt: "#334155" },
+      { name: "Smt. Poonam Yadav", role: "Assistant Teacher (LT)", qual: "M.Sc. (Bio), B.Ed.", subject: "Biology & Science", exp: "9 Years", bg: "#fce7f3", shirt: "#4338ca" },
+      { name: "Shri Anil Kumar Chauhan", role: "Computer & Sports", qual: "MCA, B.P.Ed.", subject: "Computer & Physical Ed.", exp: "8 Years", bg: "#fee2e2", shirt: "#dc2626" }
+    ];
+
+    function avatarSVG(t) {
+      return `
+        <svg viewBox="0 0 100 100" class="w-20 h-20 rounded-full mx-auto border-4 border-saffron-100 shadow-sm" xmlns="http://www.w3.org/2000/svg">
+          <rect width="100" height="100" fill="${t.bg}"/>
+          <circle cx="50" cy="38" r="17" fill="#d99b66"/>
+          <path d="M33 36 C33 18 67 18 67 36 C62 28 38 28 33 36 Z" fill="#1e293b"/>
+          <circle cx="44" cy="38" r="2" fill="#1e293b"/>
+          <circle cx="56" cy="38" r="2" fill="#1e293b"/>
+          <path d="M44 46 Q50 50 56 46" stroke="#7c2d12" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M22 96 C24 68 76 68 78 96 Z" fill="${t.shirt}"/>
+        </svg>
+      `;
+    }
+
+    function renderTeachers(query = "") {
+      const q = query.trim().toLowerCase();
+      const filtered = teachers.filter(t =>
+        t.name.toLowerCase().includes(q) ||
+        t.role.toLowerCase().includes(q) ||
+        t.subject.toLowerCase().includes(q) ||
+        t.qual.toLowerCase().includes(q)
+      );
+
+      document.getElementById('teachersCardView').innerHTML = filtered.length ? filtered.map(t => `
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 text-center shadow-sm hover:shadow-md transition">
+          ${avatarSVG(t)}
+          <h3 class="font-bold text-navy-800 text-base mt-3">${t.name}</h3>
+          <p class="text-xs font-bold text-saffron-600 uppercase tracking-wide mt-0.5">${t.role}</p>
+          <p class="text-xs text-slate-600 mt-2">${t.qual}</p>
+          <div class="mt-3 pt-3 border-t border-slate-200 flex items-center justify-between text-xs text-slate-600">
+            <span>${t.subject}</span>
+            <span class="font-bold text-navy-800">${t.exp}</span>
+          </div>
+        </div>
+      `).join('') : `<p class="col-span-full text-center text-slate-500 py-8">No matching teachers found.</p>`;
+
+      document.getElementById('teachersTableBody').innerHTML = filtered.length ? filtered.map((t, i) => `
+        <tr class="hover:bg-slate-50">
+          <td class="py-3.5 px-4 font-bold text-navy-800">${i + 1}</td>
+          <td class="py-3.5 px-4 font-semibold text-slate-800">${t.name}</td>
+          <td class="py-3.5 px-4">${t.role}</td>
+          <td class="py-3.5 px-4">${t.qual}</td>
+          <td class="py-3.5 px-4">${t.subject}</td>
+          <td class="py-3.5 px-4 font-semibold text-saffron-600">${t.exp}</td>
+        </tr>
+      `).join('') : `<tr><td colspan="6" class="py-8 text-center text-slate-500">No matching teachers found.</td></tr>`;
+    }
+
+    document.getElementById('teacherSearch').addEventListener('input', (e) => renderTeachers(e.target.value));
+
+    const btnCardView = document.getElementById('btnCardView');
+    const btnTableView = document.getElementById('btnTableView');
+    const teachersCardView = document.getElementById('teachersCardView');
+    const teachersTableView = document.getElementById('teachersTableView');
+
+    btnCardView.addEventListener('click', () => {
+      teachersCardView.classList.remove('hidden');
+      teachersTableView.classList.add('hidden');
+      btnCardView.classList.add('bg-navy-800', 'text-white');
+      btnCardView.classList.remove('text-slate-600');
+      btnTableView.classList.remove('bg-navy-800', 'text-white');
+      btnTableView.classList.add('text-slate-600');
+    });
+
+    btnTableView.addEventListener('click', () => {
+      teachersTableView.classList.remove('hidden');
+      teachersCardView.classList.add('hidden');
+      btnTableView.classList.add('bg-navy-800', 'text-white');
+      btnTableView.classList.remove('text-slate-600');
+      btnCardView.classList.remove('bg-navy-800', 'text-white');
+      btnCardView.classList.add('text-slate-600');
+    });
+
+    // 4. Photo Gallery + Lightbox
+    const galleryItems = [
+      {
+        title: "Main Inter College Campus",
+        cat: "Campus",
+        desc: "Clean, green, and disciplined campus with CCTV surveillance and spacious classrooms.",
+        svg: `<svg viewBox="0 0 360 220" class="w-full h-48 rounded-xl bg-orange-50"><rect width="360" height="220" fill="#fff7ed"/><rect y="160" width="360" height="60" fill="#16a34a"/><rect x="65" y="75" width="230" height="90" rx="6" fill="#ffffff" stroke="#172554" stroke-width="3"/><polygon points="135,75 180,40 225,75" fill="#172554"/><circle cx="180" cy="60" r="7" fill="#f97316"/><rect x="160" y="120" width="40" height="45" rx="4" fill="#172554"/><rect x="85" y="95" width="28" height="28" rx="3" fill="#60a5fa"/><rect x="247" y="95" width="28" height="28" rx="3" fill="#60a5fa"/></svg>`
+      },
+      {
+        title: "Physics & Chemistry Lab",
+        cat: "Science Lab",
+        desc: "Modern UP Board practical laboratory for Class 11 & 12 Science students.",
+        svg: `<svg viewBox="0 0 360 220" class="w-full h-48 rounded-xl bg-blue-50"><rect width="360" height="220" fill="#eff6ff"/><rect x="30" y="150" width="300" height="16" rx="4" fill="#172554"/><path d="M110 150 L130 95 H150 L170 150 Z" fill="#38bdf8" opacity="0.85"/><rect x="132" y="70" width="16" height="25" fill="#cbd5e1"/><path d="M220 150 L235 100 H255 L270 150 Z" fill="#f97316" opacity="0.9"/><rect x="237" y="78" width="16" height="22" fill="#cbd5e1"/></svg>`
+      },
+      {
+        title: "Independence Day & Cultural Event",
+        cat: "Events",
+        desc: "Flag hoisting, patriotic parade, and cultural performances by students.",
+        svg: `<svg viewBox="0 0 360 220" class="w-full h-48 rounded-xl bg-amber-50"><rect width="360" height="220" fill="#fef3c7"/><rect x="176" y="45" width="6" height="135" fill="#334155"/><rect x="182" y="48" width="76" height="16" fill="#ff9933"/><rect x="182" y="64" width="76" height="16" fill="#ffffff"/><rect x="182" y="80" width="76" height="16" fill="#138808"/><circle cx="220" cy="72" r="5" fill="#1e3a8a"/><rect x="130" y="180" width="100" height="16" rx="4" fill="#172554"/></svg>`
+      },
+      {
+        title: "Annual Sports & Athletics Meet",
+        cat: "Sports",
+        desc: "District-level athletics, Kabaddi, Kho-Kho, and Volleyball competitions.",
+        svg: `<svg viewBox="0 0 360 220" class="w-full h-48 rounded-xl bg-emerald-50"><rect width="360" height="220" fill="#dcfce7"/><ellipse cx="180" cy="145" rx="145" ry="50" fill="#ea580c" stroke="#ffffff" stroke-width="4"/><ellipse cx="180" cy="145" rx="100" ry="30" fill="#15803d" stroke="#ffffff" stroke-width="3"/><circle cx="180" cy="65" r="22" fill="#f97316"/><path d="M168 65 L176 73 L194 55" stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round"/></svg>`
+      },
+      {
+        title: "Smart Digital Classroom",
+        cat: "Campus",
+        desc: "75-inch interactive digital board for visual NCERT lessons and exam timetables.",
+        svg: `<svg viewBox="0 0 360 220" class="w-full h-48 rounded-xl bg-slate-100"><rect width="360" height="220" fill="#f1f5f9"/><rect x="65" y="42" width="230" height="120" rx="10" fill="#172554"/><rect x="77" y="54" width="206" height="96" rx="4" fill="#0f172a"/><text x="180" y="96" text-anchor="middle" fill="#fb923c" font-size="14" font-weight="bold">SMART CLASS</text><text x="180" y="118" text-anchor="middle" fill="#94a3b8" font-size="10">UP Board NCERT Digital Learning</text></svg>`
+      },
+      {
+        title: "Science Exhibition (INSPIRE MANAK)",
+        cat: "Science Lab",
+        desc: "Students presenting innovative working models for district and state exhibitions.",
+        svg: `<svg viewBox="0 0 360 220" class="w-full h-48 rounded-xl bg-indigo-50"><rect width="360" height="220" fill="#eef2ff"/><circle cx="180" cy="100" r="42" fill="#fb923c" opacity="0.25"/><circle cx="180" cy="100" r="24" fill="#f97316"/><rect x="168" y="128" width="24" height="16" rx="3" fill="#172554"/><rect x="90" y="160" width="180" height="14" rx="4" fill="#1e3a8a"/></svg>`
+      }
+    ];
+
+    function renderGallery(cat = "All") {
+      const grid = document.getElementById('galleryGrid');
+      const items = cat === "All" ? galleryItems : galleryItems.filter(g => g.cat === cat);
+      grid.innerHTML = items.map(item => `
+        <div class="group bg-white border border-slate-200 rounded-2xl p-3.5 cursor-pointer hover:shadow-lg transition" onclick="openLightbox(${galleryItems.indexOf(item)})">
+          <div class="overflow-hidden rounded-xl">${item.svg}</div>
+          <div class="mt-3 px-1 flex items-center justify-between">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-saffron-600">${item.cat}</span>
+              <h3 class="font-bold text-navy-800 text-sm">${item.title}</h3>
+            </div>
+            <span class="text-xs font-semibold text-navy-800 bg-slate-100 px-2.5 py-1 rounded-lg">View</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    document.querySelectorAll('.gallery-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.gallery-tab').forEach(t => {
+          t.classList.remove('bg-navy-800', 'text-white');
+          t.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        });
+        tab.classList.add('bg-navy-800', 'text-white');
+        tab.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+        renderGallery(tab.dataset.cat);
+      });
+    });
+
+    const lightboxModal = document.getElementById('lightboxModal');
+    window.openLightbox = function(idx) {
+      const item = galleryItems[idx];
+      document.getElementById('lbCat').textContent = item.cat;
+      document.getElementById('lbTitle').textContent = item.title;
+      document.getElementById('lbImage').innerHTML = item.svg;
+      document.getElementById('lbDesc').textContent = item.desc;
+      lightboxModal.classList.remove('hidden');
+    };
+
+    document.getElementById('closeLightbox').addEventListener('click', () => lightboxModal.classList.add('hidden'));
+    lightboxModal.addEventListener('click', (e) => {
+      if (e.target === lightboxModal) lightboxModal.classList.add('hidden');
+    });
+
+    // 5. Admission Form Conditional Stream & Submission
+    const classApply = document.getElementById('classApply');
+    const streamWrapper = document.getElementById('streamWrapper');
+    const streamSelect = document.getElementById('streamSelect');
+
+    classApply.addEventListener('change', () => {
+      if (classApply.value === 'Class 11' || classApply.value === 'Class 12') {
+        streamWrapper.classList.remove('hidden');
+        streamSelect.required = true;
+      } else {
+        streamWrapper.classList.add('hidden');
+        streamSelect.required = false;
+        streamSelect.value = '';
+      }
+    });
+
+    document.getElementById('admissionForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const student = document.getElementById('stuName').value.trim();
+      const cls = classApply.value;
+      const stream = streamSelect.value ? ` (${streamSelect.value})` : '';
+      document.getElementById('admissionConfirmMsg').textContent =
+        `Thank you! Inquiry for ${student} — ${cls}${stream} has been submitted. Our admission desk will contact you shortly.`;
+      document.getElementById('admissionConfirmation').classList.remove('hidden');
+      e.target.reset();
+      streamWrapper.classList.add('hidden');
+      streamSelect.required = false;
+    });
+
+    // Initialize
+    renderNotices();
+    renderTeachers();
+    renderGallery();
+  </script>
+</body>
+</html>
